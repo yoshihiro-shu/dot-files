@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "permission_prompt|idle_prompt|elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "afplay /Users/yoshihiroshu/Downloads/PokemonRG_Music/11_ポケモン回復.wav"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "afplay /Users/yoshihiroshu/Downloads/PokemonRG_Music/11_ポケモン回復.wav"
+          }
+        ]
+      }
+    ]
+  }
+}
