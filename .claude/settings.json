@@ -1,4 +1,28 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Edit(*)",
+      "Fetch(*)",
+      "Glob(*)",
+      "Grep(*)",
+      "LS(*)",
+      "MultiEdit(*)",
+      "NotebookEdit(*)",
+      "NotebookRead(*)",
+      "Read(*)",
+      "Task(*)",
+      "TodoRead(*)",
+      "TodoWrite(*)",
+      "Update(*)",
+      "Write(*)"
+    ],
+    "deny": [
+      "Bash(kubectl:*)",
+      "Bash(:*kubectl:*)"
+    ],
+    "defaultMode": "acceptEdits"
+  },
   "hooks": {
     "Notification": [
       {
